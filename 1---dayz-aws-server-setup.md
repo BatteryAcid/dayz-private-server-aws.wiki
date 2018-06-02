@@ -33,6 +33,7 @@
     - go to instances view and watch your instance start.  Click on it to view details like IP, etc.
     - once it's done initializing you can remote desktop in (actually once it gives you the IP you're good)
 
+Tip: Once you've created the instance once, you can then select it and hit _Actions -> Launch more like this_ and it pre-fills all this out for you!
 ***
 
 **Start/Stop Notes**

@@ -7,17 +7,20 @@
     - I tried to consolidate the downloads into a structure that should ease installment
 
 # Downloads
-
-### Tools
+> Tools
 - Firefox
 - 7-Zip
 - Sublime Text 3 (or whatever text editor you prefer)
-
-http://se1.dayz.nu/latest/1.9.0/Stable/29/
-- @DayZMod_Server-1.9.0-Full.rar
-- dayz_1337.chernarus.rar
-
-
+> Configuration Files
+- TODO: from this repo
+> DayZ Mod 
+- DayZ Server Mod Files and Chernarus Mission: http://se1.dayz.nu/latest/1.9.0/Stable/29/
+    - @DayZMod_Server-1.9.0-Full.rar
+    - dayz_1337.chernarus.rar
+> Windows Server Support Files  
+- todo
+- todo
+- todo
 
 # Setup
 

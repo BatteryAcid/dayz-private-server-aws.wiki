@@ -24,3 +24,8 @@
     - change the size to `60GB`
     - Note: Unfortunately this moves the selection out of the free tier
         - I ran into an issue with not enough space.  My hope is after some improvements we'll be able to scale back the size to the free tier limit
+6. Hit Next until `Configure Security Group`
+    - Name the new group something like `dayz-server-group`
+    - Add the following rules, select MY_IP for source.  These will be adjusted later.
+        > Custom TCP Rule TCP 3389        MY_IP/32 remote desktop from home  
+        > Custom UDP Rule UDP 2302 - 2303 MY_IP/32 dayz game ports  

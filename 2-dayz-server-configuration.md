@@ -13,13 +13,20 @@
 - 7-Zip
 - Sublime Text 3 (or whatever text editor you prefer)
 
-### Configuration and Server Tool Files
+http://se1.dayz.nu/latest/1.9.0/Stable/29/
+- @DayZMod_Server-1.9.0-Full.rar
+- dayz_1337.chernarus.rar
 
 
 
 # Setup
 
 - folder creation
+- create folders
+    - `c:\steamcmd`
+    - `c:\arma2`
+    - `c:\arma2oa`
+
 - extract and moving
 
 # Configuration

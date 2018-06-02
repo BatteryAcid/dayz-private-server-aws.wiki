@@ -29,3 +29,16 @@
     - Add the following rules, select MY_IP for source.  These will be adjusted later.
         > Custom TCP Rule TCP 3389        MY_IP/32 remote desktop from home  
         > Custom UDP Rule UDP 2302 - 2303 MY_IP/32 dayz game ports  
+7. Hit `Review and Launch` then `Launch`
+    - go to instances view and watch your instance start.  Click on it to view details like IP, etc.
+    - once it's done initializing you can remote desktop in (actually once it gives you the IP you're good)
+
+***
+
+**Start/Stop Notes**  
+    - you can start/stop with the `Actions` menu
+- If you stop the server (like to save on costs) the IP and DNS both change on restart.
+    - When it starts again you'll have to update the IP where you connect to the game and the DNS in remote desktop. 
+    - You'll also have to update the Watchdog.bat's IP for the server
+
+## Remote Desktop to Server

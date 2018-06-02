@@ -43,3 +43,6 @@
     - Or you could setup an [Elastic IP](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html?icmpid=docs_ec2_console) but that won't be covered here.
 
 ## Remote Desktop to Server
+
+1. Download your favorite remote desktop client
+2. 

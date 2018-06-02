@@ -8,6 +8,14 @@
 
 # Downloads
 
+### Tools
+- Firefox
+- 7-Zip
+- Sublime Text 3 (or whatever text editor you prefer)
+
+### Configuration and Server Tool Files
+
+
 
 # Setup
 

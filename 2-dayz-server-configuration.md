@@ -21,15 +21,21 @@
 - [Visual C++ Redistributable for Visual Studio 2012 Update 4](https://www.microsoft.com/en-us/download/details.aspx?id=30679)
 - [Visual C++ Redistributable Packages for Visual Studio 2013](https://www.microsoft.com/en-us/download/details.aspx?id=40784)
 - [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
+> MySQL (Not the full Server, just need to be able to execute commands)
+- [MySQL Shell 8.0.11](https://dev.mysql.com/downloads/shell/)
+> DirectX (Required for Arma2oaserver to run)
+- [DirectX End-User Runtimes (June 2010)](https://www.microsoft.com/en-ca/download/details.aspx?id=8109&NavToggle=True)
+> SteamCMD
+- [SteamCMD for Windows](https://steamcdn-a.akamaihd.net/client/installer/steamcmd.zip )
 
 # Setup
 
-- folder creation
 - create folders
     - `c:\steamcmd`
     - `c:\arma2`
     - `c:\arma2oa`
 
 - extract and moving
+- SteamCMD Docs [https://developer.valvesoftware.com/wiki/SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD)
 
 # Configuration

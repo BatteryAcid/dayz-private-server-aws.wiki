@@ -10,6 +10,7 @@
     - If you're new to AWS, the account you setup initially is your `Root Account`.  
         - AWS recommends using an IAM Sub Account to perform work with, up to you: [Create IAM User](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_create_console)
         - If you do use a sub account, attach AdministratorAccess policy directly just to be quick and have access to everything, then login with that user.
+- Full [AWS Docs on Launching/Connected to Windows instances](https://docs.aws.amazon.com/AWSEC2/latest/WindowsGuide/EC2_GetStarted.html#ec2-connect-to-instance-windows) 
 - instructions assume you're logged in
 
 ## Create Windows EC2 Server
@@ -57,4 +58,8 @@ Tip: Once you've created the instance once, you can then select it and hit _Acti
 ## Remote Desktop to Server
 
 1. Download your favorite remote desktop client
-2. 
+2. Use the downloaded `instance-name.rdp` and the password to connect
+    - hit `continue` if you get a certificate warning message
+    - you should now see the desktop
+
+You are now ready to get started on configuring your DayZ Server.  

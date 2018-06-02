@@ -8,7 +8,7 @@
 - wanted to make this for users who may have experience with AWS or would like to learn.  Lots of cool stuff there.
 
 ## Limitations
-- Just getting started with hosting DayZ servers so there may be a few things I overlooked or may not be aware of
+- Just getting started with hosting DayZ servers and Windows Servers in general, so there may be a few things I overlooked or may not be aware of
 - By using the smaller Free Tier instance, we may run into CPU cycle throttling.  You could just up the instance size but then your costs are going to rise. 
 - more improvements are sure to come
 

@@ -45,7 +45,7 @@
         - Generate the password and write it down!
         - Now go to the Remote Desktop section below
 
-Tip: Once you've created the instance once, you can then select it and hit _Actions -> Launch more like this_ and it pre-fills all this out for you!
+> Tip: Once you've created the instance once, you can then select it and hit _Actions -> Launch more like this_ and it pre-fills all this out for you!
 ***
 
 **Start/Stop Notes**
@@ -62,4 +62,6 @@ Tip: Once you've created the instance once, you can then select it and hit _Acti
     - hit `continue` if you get a certificate warning message
     - you should now see the desktop
 
-You are now ready to get started on configuring your DayZ Server.  
+***
+
+[You are now ready to get started on configuring your DayZ Server](../2-dayz-server-configuration)

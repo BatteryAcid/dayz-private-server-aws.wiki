@@ -1,6 +1,6 @@
 ## Welcome to the dayz-private-server wiki!
 - Contents include instructions on how to host a **Vanilla DayZ Private Server on AWS**
-- When finished you and your friends should be able to connect and play!
+- When finished you and your friends should be able to connect and play! (with limitations, see below)
 - TODO: credits to other blog, largely based on that guide
 
 ## Why AWS
@@ -8,6 +8,8 @@
 
 ## Limitations
 - Just getting started with hosting DayZ servers so there may be a few things I overlooked or may not be aware of
+- By using the smaller Free Tier instance, we may run into CPU cycle throttling.  You could just up the instance size but then your costs are going to rise. 
+- more improvements are sure to come
 
 ## Estimated Monthly Costs
 - tried to configure the cheapest options

@@ -2,6 +2,7 @@
 - Contents include instructions on how to host a **Vanilla DayZ Private Server on AWS**
 - When finished you and your friends should be able to connect and play! (with limitations, see below)
 - TODO: credits to other blog, largely based on that guide
+- for any questions/suggestions/corrections/comments please use the Issues tab
 
 ## Why AWS
 - wanted to make this for users who may have experience with AWS or would like to learn.  Lots of cool stuff there.

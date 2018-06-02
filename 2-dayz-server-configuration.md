@@ -13,8 +13,8 @@
 - Sublime Text 3 (or whatever text editor you prefer)
 > Configuration Files
 - TODO: from this repo
-> DayZ Mod 
-- DayZ Server Mod Files and Chernarus Mission: http://se1.dayz.nu/latest/1.9.0/Stable/29/
+> DayZ Server Mod Files and Chernarus Mission 
+- http://se1.dayz.nu/latest/1.9.0/Stable/29/
     - @DayZMod_Server-1.9.0-Full.rar
     - dayz_1337.chernarus.rar
 > Windows Server Support Files  

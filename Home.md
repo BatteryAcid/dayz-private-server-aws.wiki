@@ -10,7 +10,7 @@ Welcome to the dayz-private-server wiki!
 
 ## Limitations
 
-- Just getting started with hosting DayZ servers so they may be a few things I overlooked or may not be aware of
+- Just getting started with hosting DayZ servers so there may be a few things I overlooked or may not be aware of
 
 ## Estimated Monthly Costs
 

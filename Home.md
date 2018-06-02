@@ -1,5 +1,7 @@
-Welcome to the dayz-private-server wiki!
+## Welcome to the dayz-private-server wiki!
 
+- Contents include instructions on how to host a **Vanilla DayZ Private Server on AWS**
+- When finished you and your friends should be able to connect and play!
 - TODO: credits to other blog, largely based on that guide
 
 ## Why AWS

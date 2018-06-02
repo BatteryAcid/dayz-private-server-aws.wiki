@@ -23,22 +23,28 @@
 - [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
 > MySQL (Not the full Server, just need to be able to execute commands)
 - [MySQL Shell 8.0.11](https://dev.mysql.com/downloads/shell/)
-> DirectX (Required for Arma2oaserver to run)
+> TODO: remove, not needed DirectX (Required for Arma2oaserver to run)
 - [DirectX End-User Runtimes (June 2010)](https://www.microsoft.com/en-ca/download/details.aspx?id=8109&NavToggle=True)
 > SteamCMD
 - [SteamCMD for Windows](https://steamcdn-a.akamaihd.net/client/installer/steamcmd.zip )
 
 # 2 Setup
 
-- create folders
+- Create folders
     - `c:\steamcmd`
     - `c:\arma2`
     - `c:\arma2oa`
     - `c:\arma2oa\MPMissions`
 
-- extract
-    - support-files.zip in place (downloads folder)
-        - TODO moves
+- Extract  
+    - `support-files.zip` in place (downloads folder)
+        - copy `servertools` directory -> `c:\servertools`
+        - unzip the following where they are inside `c:\servertools\`
+            - Bec.zip
+            - DaRT.zip
+        - copy the `cfgdayz` directory -> `c:\cfgdayz`
+        - we'll come back to all of these
+    - `streamcmd.zip` -> `c:\steamcmd`
     - `@DayZMod_Server-1.9.0-Full.rar` -> `c:\arma2oa`
         - Extracted files should look something like:
         > c:\arma2oa\\@Dayz  

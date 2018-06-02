@@ -39,7 +39,6 @@
 
 - you can start/stop with the `Actions` menu  
 - If you stop the server (like to save on costs) the IP and DNS both change on restart    
-    - When it starts again you'll have to update the IP where you connect to the game and the DNS in remote desktop.  
-    - You'll also have to update the Watchdog.bat's IP for the server  
+    - When it starts again, update the IP where you connect to the game and the DNS in remote desktop.
 
 ## Remote Desktop to Server

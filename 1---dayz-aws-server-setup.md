@@ -2,13 +2,16 @@
 
 - TODO
 
-### Prerequisites 
+## Prerequisites
 
 - You'll need an Amazon Web Services (AWS) account
     - requires credit card on file 
+    - If you're new to AWS, the account you setup initially is your `Root Account`.  
+        - AWS recommends using an IAM Sub Account to perform work with, up to you: [Create IAM User](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_create_console)
+        - If you do use a sub account, attach AdministratorAccess policy directly just to be quick and have access to everything.
 - instructions assume you're logged in
 
-### Create Windows EC2 Server
+## Create Windows EC2 Server
 
 1. Go to Services -> EC2 -> Instances
 2. Click Launch Instance

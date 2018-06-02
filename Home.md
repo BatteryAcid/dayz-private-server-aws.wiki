@@ -7,6 +7,11 @@
 ## Why AWS
 - wanted to make this for users who may have experience with AWS or would like to learn.  Lots of cool stuff there.
 
+## Prerequisites
+
+- Must have a Steam account with both games `Arma2` and `Arma2 Operation Arrowhead` 
+- Of Course you'll also need the `DayZ Mod` game as well to play and test server connection
+
 ## Limitations
 - Just getting started with hosting DayZ servers and Windows Servers in general, so there may be a few things I overlooked or may not be aware of
 - By using the smaller Free Tier instance, we may run into CPU cycle throttling.  You could just up the instance size but then your costs are going to rise. 

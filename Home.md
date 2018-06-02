@@ -8,6 +8,10 @@ Welcome to the dayz-private-server wiki!
 - tried to configure the cheapest options
 - improvements to the DayZ server configuration will be needed to completely optimize server costs
 
+## Limitations
+
+- Just getting started with hosting DayZ servers so they may be a few things I overlooked or may not be aware of
+
 ## Estimated Monthly Costs
 
 - TODO

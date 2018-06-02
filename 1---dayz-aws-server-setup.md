@@ -40,5 +40,6 @@
 - you can start/stop with the `Actions` menu  
 - If you stop the server (like to save on costs) the IP and DNS both change on restart    
     - When it starts again, update the IP where you connect to the game and the DNS in remote desktop.
+    - Or you could setup an [Elastic IP](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html?icmpid=docs_ec2_console) but that won't be covered here.
 
 ## Remote Desktop to Server

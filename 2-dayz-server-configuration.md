@@ -6,13 +6,13 @@
     - There are some minor AWS specific parts
     - I tried to consolidate the downloads into a structure that should ease installment
 
-# Downloads
+# 1 Downloads
 > Tools
 - Firefox
 - 7-Zip
 - Sublime Text 3 (or whatever text editor you prefer)
-> Configuration Files
-- TODO: from this repo
+> Configuration Files from the parent repository
+- [Consolidated config files and server tools](https://github.com/BatteryAcid/dayz-private-server-aws/raw/master/dist/dayz-mod-1.9.0/support-files.zip)
 > DayZ Server Mod Files and Chernarus Mission 
 - http://se1.dayz.nu/latest/1.9.0/Stable/29/
     - @DayZMod_Server-1.9.0-Full.rar
@@ -28,14 +28,28 @@
 > SteamCMD
 - [SteamCMD for Windows](https://steamcdn-a.akamaihd.net/client/installer/steamcmd.zip )
 
-# Setup
+# 2 Setup
 
 - create folders
     - `c:\steamcmd`
     - `c:\arma2`
     - `c:\arma2oa`
+    - `c:\arma2oa\MPMissions`
 
-- extract and moving
+- extract
+    - support-files.zip in place (downloads folder)
+        - TODO moves
+    - `@DayZMod_Server-1.9.0-Full.rar` -> `c:\arma2oa`
+        - Extracted files should look something like:
+        > c:\arma2oa\\@Dayz  
+        > c:\arma2oa\\@Hive  
+        > ...
+    - `dayz_1337.chernarus.rar` -> `c:\arma2oa\MPMissions`
+        - Extracted files should look something like:
+        > c:\arma2oa\MPMissions\dayz_1337.chernarus\config_dist.sqf  
+        > ...
+
+# 3 Configuration
+
+- Install games TODO:
 - SteamCMD Docs [https://developer.valvesoftware.com/wiki/SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD)
-
-# Configuration

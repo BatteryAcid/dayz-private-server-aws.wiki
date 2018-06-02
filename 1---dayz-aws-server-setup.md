@@ -1,6 +1,7 @@
-## TOC
+## TL;DR
 
-- TODO
+- start a Windows Server 2012 AMI and make sure you can remote desktop in
+- add the below security group rules
 
 ## Prerequisites
 
@@ -30,8 +31,18 @@
         > Custom TCP Rule TCP 3389        MY_IP/32 remote desktop from home  
         > Custom UDP Rule UDP 2302 - 2303 MY_IP/32 dayz game ports  
 7. Hit `Review and Launch` then `Launch`
+    - **Important**
+    - a pop-up about `key pairs` should appear.  If you don't have a key, select `Create a new key pair`.  
+    - Name it like `20MAY2018-johns-key-1`
+    - **Hit Download Key Pair**,  put it in a secure area on your computer that you'll remember.
+    - Then hit `Launch Instance`
+8. Get Remote Desktop configuration for this instance
     - go to instances view and watch your instance start.  Click on it to view details like IP, etc.
-    - once it's done initializing you can remote desktop in (actually once it gives you the IP you're good)
+    - once it's done initializing (actually once it shows you the IP you're good), select it and hit `Connect`
+    - Follow the instructions on the `Connect To Your Instance` popup
+        - download the remote desktop File.  Should be an `instance-name.rdp`
+        - Generate the password and write it down!
+        - Now go to the Remote Desktop section below
 
 Tip: Once you've created the instance once, you can then select it and hit _Actions -> Launch more like this_ and it pre-fills all this out for you!
 ***

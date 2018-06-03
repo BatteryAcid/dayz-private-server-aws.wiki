@@ -62,6 +62,7 @@
     - hit `continue` if you get a certificate warning message
     - you should now see the desktop
 
+> Tip: use the Disconnect option under the "power" icon, if you wish to end your session.
 ***
 
 [You are now ready to get started on configuring your DayZ Server](../2-dayz-server-configuration)

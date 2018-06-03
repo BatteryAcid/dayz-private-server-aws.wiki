@@ -65,7 +65,7 @@
         > c:\arma2oa\MPMissions\dayz_1337.chernarus\config_dist.sqf  
         > ...
 
-# 3 Configuration
+# 3 Installation
 
 1. Install games and Arma2 servers
     - open PowerShell and run:  
@@ -103,6 +103,12 @@
 3. Back in the Downloads folder, run (just double-click on) `create_addons_link.bat`
     - this creates a SYMLINK in `c:\arma2oa` to the `addons` folder in `c:\arma2` 
 
+4. Run all the executables downloaded for Visual C++ Redistributable 
 
+5. Run the MySQL Shell installer
+
+# 4 Configuration
+
+1. asfasdf
 
 

@@ -132,7 +132,28 @@
     - Note: While the server is running this file is locked and renamed for the instance
 
 5. Edit `c:\servertools\WatchDog.bat`
-    - 
+    - `MYSQLPath` has to be updated to point to MySQL Shell installation
+        - Actually not sure this is even used
+    - `MYSQLExe` has to be changed to point to MySQL Shell executable 
+        - Like `set MYSQLExe="C:\Program Files\MySQL\MySQL Server 8.0\bin\mysql.exe"` 
+    - _We'll come back to the database settings after we set it up_
+    - otherwise just look over all the `set` lines to make sure they look correct
+
+6. Edit `c:\servertools\BEC\config\config.cfg`
+    - Verify the following:
+        - `Ip = 127.0.0.1`
+        - `Port = 2302`
+        - `BePath = C:\cfgdayz\BattlEye`
+   - Comment out `BeCustomBanFiles`, `WhiteListFile`, and `WhiteListKickMsg` unless of course you're using them
+
+7. Edit `c:\windows\system32\drivers\etc\hosts`
+    - BEC is no longered maintained but will still try to _Phone home_, so to short circuit this quicker, add the following  
+        > 127.0.0.1 ibattle.org   
+        > 127.0.0.1 www.ibattle.org
+
+8. Back in PowerShell, add the firewall settings.  Run the following:
+> netsh advfirewall firewall add rule name="ArmA 2 OA UDP 2302" protocol=UDP dir=in localport=2302 action=allow  
+> netsh advfirewall firewall add rule name="ArmA 2 OA UDP 2303” protocol=UDP dir=in localport=2303 action=allow  
+> netsh advfirewall firewall add rule name="ArmA 2 OA UDP outbound” protocol=UDP dir=out localport=any action=allow  
+> netsh advfirewall firewall add rule name="ArmA 2 OA TCP 3306” protocol=TCP dir=in localport=3306 action=allow  
     
-
-

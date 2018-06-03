@@ -87,8 +87,8 @@
        - steam> `app_update 33930`  
 
     - install Arma2 and Arma2oa servers
-       - Steam recommends doing these anonymously or from a separate account
-       - steam> `login anonymous`  
+       - Steam recommends doing these from a separate account, but up to you
+       - steam> `login anotherAccount`  
        **arma2server:**
        - steam> `force_install_dir c:\arma2\`
        - steam> `app_update 33905`  

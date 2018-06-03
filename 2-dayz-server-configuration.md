@@ -22,6 +22,7 @@
     - dayz_1337.chernarus.rar  
 
 **Windows Server Support Files**   
+> make sure to get both x86 and x64 versions installed.
 - [Visual C++ Redistributable for Visual Studio 2012 Update 4](https://www.microsoft.com/en-us/download/details.aspx?id=30679)  
 - [Visual C++ Redistributable Packages for Visual Studio 2013](https://www.microsoft.com/en-us/download/details.aspx?id=40784)  
 - [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145)  

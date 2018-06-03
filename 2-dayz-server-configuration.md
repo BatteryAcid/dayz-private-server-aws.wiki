@@ -50,8 +50,8 @@
         - extract `c:\cfgdayz\BattlEye\Battleye-Filters-1.9.zip` in place  
             - move the extracted files to the `c:\cfgdayz\BattlEye\` level
             - Should look something like:
-            > `c:\cfgdayz\BattlEye\addbackpackcargo.txt`  
-            > `c:\cfgdayz\BattlEye\addmagazinecargo.txt`  
+            > c:\cfgdayz\BattlEye\addbackpackcargo.txt  
+            > c:\cfgdayz\BattlEye\addmagazinecargo.txt  
             > ...
         - we'll come back to all of these  
     - `streamcmd.zip` -> `c:\steamcmd`
@@ -64,7 +64,39 @@
         - Extracted files should look something like:
         > c:\arma2oa\MPMissions\dayz_1337.chernarus\config_dist.sqf  
         > ...
+
 # 3 Configuration
 
-- Install games TODO:
+1. Install games  
+    - You can manually run these or execute the help scripts, i prefer manually at this point.
+    - open PowerShell and run:  
+        `cd c:\steamcmd`  
+        `.\steamcmd.exe`  
+    - You should now be inside the Steam shell.  Run the following:
+       - steam> `login yourUserName`
+       - may have to verify the server by entering code sent to email on account
+
+    - install Arma2
+       - steam> `force_install_dir c:\arma2\`
+       - steam> `app_update 33900`
+           - Note: my Arma2 game ID was 33900, but I think newer purchases were ID'ed by 33910
+           - So use which ever works, or visit Community Hub from game inside Stream portal
+
+    - install Arma2oa
+       - steam> `force_install_dir c:\arma2oa\`
+       - steam> `app_update 33930`  
+
+    - install Arma2 and Arma2oa servers
+       - Steam recommends doing this anonymously or from a separate account.
+       - steam> `login anonymous`
+    
+       - arma2server
+       - steam> `force_install_dir c:\arma2\`
+       - steam> `app_update 33905`
+
+       - arma2oaserver
+       - steam> `force_install_dir c:\arma2oa\`
+       - steam> `app_update 33935`
+
+
 - SteamCMD Docs [https://developer.valvesoftware.com/wiki/SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD)

@@ -8,26 +8,29 @@
     - Does NOT currently cover upgrading an existing installation to the latest version
 
 # 1 Downloads
-> Tools
-- Firefox
-- 7-Zip
-- Sublime Text 3 (or whatever text editor you prefer)
-> Configuration Files from the parent repository
-- [Consolidated config files and server tools](https://github.com/BatteryAcid/dayz-private-server-aws/raw/master/dist/dayz-mod-1.9.0/support-files.zip)
-> DayZ Server Mod Files and Chernarus Mission 
+**Tools**  
+- Firefox  
+- 7-Zip  
+- Sublime Text 3 (or whatever text editor you prefer)  
+
+**Configuration Files from the parent repository**  
+- [Consolidated config files and server tools](https://github.com/BatteryAcid/dayz-private-server-aws/raw/master/dist/dayz-mod-1.9.0/support-files.zip)  
+
+**DayZ Server Mod Files and Chernarus Mission**  
 - http://se1.dayz.nu/latest/1.9.0/Stable/29/
     - @DayZMod_Server-1.9.0-Full.rar
-    - dayz_1337.chernarus.rar
-> Windows Server Support Files  
-- [Visual C++ Redistributable for Visual Studio 2012 Update 4](https://www.microsoft.com/en-us/download/details.aspx?id=30679)
-- [Visual C++ Redistributable Packages for Visual Studio 2013](https://www.microsoft.com/en-us/download/details.aspx?id=40784)
-- [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
-> MySQL (Not the full Server, just need to be able to execute commands)
-- [MySQL Shell 8.0.11](https://dev.mysql.com/downloads/shell/)
-> TODO: remove, not needed DirectX (Required for Arma2oaserver to run)
-- [DirectX End-User Runtimes (June 2010)](https://www.microsoft.com/en-ca/download/details.aspx?id=8109&NavToggle=True)
-> SteamCMD
-- [SteamCMD for Windows](https://steamcdn-a.akamaihd.net/client/installer/steamcmd.zip )
+    - dayz_1337.chernarus.rar  
+
+**Windows Server Support Files**   
+- [Visual C++ Redistributable for Visual Studio 2012 Update 4](https://www.microsoft.com/en-us/download/details.aspx?id=30679)  
+- [Visual C++ Redistributable Packages for Visual Studio 2013](https://www.microsoft.com/en-us/download/details.aspx?id=40784)  
+- [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145)  
+
+**MySQL** (Not the full Server, just need to be able to execute commands)  
+- [MySQL Shell 8.0.11](https://dev.mysql.com/downloads/shell/)  
+
+**SteamCMD**  
+- [SteamCMD for Windows](https://steamcdn-a.akamaihd.net/client/installer/steamcmd.zip)  
 
 # 2 Setup
 

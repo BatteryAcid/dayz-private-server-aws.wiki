@@ -115,6 +115,16 @@
     - You can edit `dayz_ServerMessages` to display custom login messages
 
 2. Delete folder `c:\arma2oa\cfgdayz`
-    - The `aram2oaserver` can read these files which makes it susceptible to hackers/scripters 
+    - The `arma2oaserver` can read these files which makes it susceptible to hackers/scripters 
 
-3. 
+3. Edit `c:\cfgdayz\server.cfg`
+    - `hostname`: name of the server that shall be displayed in the public server list
+    - `passwordAdmin`: Password to become server admin. When you're in Arma MP and connected to the server, type '#login xyz'
+    - `motd`: for setting the message of the day
+    - `maxPlayers'
+    - `verifySignatures = 1;`
+    - `requiredBuild = 131129;` (or higher if a new build of arma2oa is released)
+    - `template = dayz_1337.Chernarus;`
+
+
+

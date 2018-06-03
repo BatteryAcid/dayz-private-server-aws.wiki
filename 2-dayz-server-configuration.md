@@ -97,5 +97,12 @@
 
     - SteamCMD Docs for reference [https://developer.valvesoftware.com/wiki/SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD)
 
-2. Run, just double-click on, `create_addons_link.bat`
+2. Run `C:\arma2oa\DirectX\DXSETUP.exe`
+    - installs the DirectX requirements
+
+3. Back in the Downloads folder, run (just double-click on) `create_addons_link.bat`
     - this creates a SYMLINK in `c:\arma2oa` to the `addons` folder in `c:\arma2` 
+
+
+
+

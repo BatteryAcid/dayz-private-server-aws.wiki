@@ -95,6 +95,7 @@
        **arma2oaserver:**
        - steam> `force_install_dir c:\arma2oa\`
        - steam> `app_update 33935`
+       - steam> `quit`
 
     - SteamCMD Docs for reference [https://developer.valvesoftware.com/wiki/SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD)
 

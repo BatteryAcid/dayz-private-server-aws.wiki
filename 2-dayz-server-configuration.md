@@ -126,5 +126,13 @@
     - `requiredBuild = 131129;` (or higher if a new build of arma2oa is released)
     - `template = dayz_1337.Chernarus;`
 
+4. Edit `c:\cfgdayz\BattlEye\BEServer.cfg`
+    - Set `RconPassword`, do not leave empty
+    - Used with DaRT and other admin Tools.
+    - Note: While the server is running this file is locked and renamed for the instance
+
+5. Edit `c:\servertools\WatchDog.bat`
+    - 
+    
 
 

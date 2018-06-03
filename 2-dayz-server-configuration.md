@@ -152,8 +152,8 @@
         > 127.0.0.1 www.ibattle.org
 
 8. Back in PowerShell, add the firewall settings.  Run the following:
-> netsh advfirewall firewall add rule name="ArmA 2 OA UDP 2302" protocol=UDP dir=in localport=2302 action=allow  
-> netsh advfirewall firewall add rule name="ArmA 2 OA UDP 2303” protocol=UDP dir=in localport=2303 action=allow  
-> netsh advfirewall firewall add rule name="ArmA 2 OA UDP outbound” protocol=UDP dir=out localport=any action=allow  
-> netsh advfirewall firewall add rule name="ArmA 2 OA TCP 3306” protocol=TCP dir=in localport=3306 action=allow  
+> - netsh advfirewall firewall add rule name="ArmA 2 OA UDP 2302" protocol=UDP dir=in localport=2302 action=allow  
+> - netsh advfirewall firewall add rule name="ArmA 2 OA UDP 2303” protocol=UDP dir=in localport=2303 action=allow  
+> - netsh advfirewall firewall add rule name="ArmA 2 OA UDP outbound” protocol=UDP dir=out localport=any action=allow  
+> - netsh advfirewall firewall add rule name="ArmA 2 OA TCP 3306” protocol=TCP dir=in localport=3306 action=allow  
     

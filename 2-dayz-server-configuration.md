@@ -11,7 +11,7 @@
 **Tools**  
 - Firefox  
 - 7-Zip  
-- Sublime Text 3 (or whatever text editor you prefer)  
+- Sublime Text 3 (or whatever text editor you prefer, or just use Notepad!)  
 
 **Configuration Files from the parent repository**  
 - [Consolidated config files and server tools](https://github.com/BatteryAcid/dayz-private-server-aws/raw/master/dist/dayz-mod-1.9.0/support-files.zip)  

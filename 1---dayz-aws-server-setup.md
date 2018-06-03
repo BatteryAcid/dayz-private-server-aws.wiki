@@ -41,8 +41,9 @@
     - go to instances view and watch your instance start.  Click on it to view details like IP, etc.
     - once it's done initializing (actually once it shows you the IP you're good), select it and hit `Connect`
     - Follow the instructions on the `Connect To Your Instance` popup
-        - download the remote desktop File.  Should be an `instance-name.rdp`
-        - Generate the password and write it down!
+        - download the remote desktop File.  It should prompt you to find the key you saved earlier to generate the password.
+        - Then hit `decrypt password` button.  Save the password!
+        - Should download a `instance-name.rdp` file
         - Now go to the Remote Desktop section below
 
 > Tip: Once you've created the instance once, you can then select it and hit _Actions -> Launch more like this_ and it pre-fills all this out for you!

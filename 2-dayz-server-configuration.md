@@ -67,11 +67,10 @@
 
 # 3 Configuration
 
-1. Install games  
-    - You can manually run these or execute the help scripts, i prefer manually at this point.
+1. Install games and Arma2 servers
     - open PowerShell and run:  
         `cd c:\steamcmd`  
-        `.\steamcmd.exe`  
+        `.\steamcmd.exe`
     - You should now be inside the Steam shell.  Run the following:
        - steam> `login yourUserName`
        - may have to verify the server by entering code sent to email on account
@@ -87,14 +86,12 @@
        - steam> `app_update 33930`  
 
     - install Arma2 and Arma2oa servers
-       - Steam recommends doing this anonymously or from a separate account.
-       - steam> `login anonymous`
-    
-       - arma2server
+       - Steam recommends doing these anonymously or from a separate account
+       - steam> `login anonymous`  
+       **arma2server:**
        - steam> `force_install_dir c:\arma2\`
-       - steam> `app_update 33905`
-
-       - arma2oaserver
+       - steam> `app_update 33905`  
+       **arma2oaserver:**
        - steam> `force_install_dir c:\arma2oa\`
        - steam> `app_update 33935`
 

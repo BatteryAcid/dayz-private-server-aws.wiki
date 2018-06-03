@@ -44,7 +44,13 @@
             - Bec.zip
             - DaRT.zip
         - copy the `cfgdayz` directory -> `c:\cfgdayz`
-        - we'll come back to all of these
+        - extract `c:\cfgdayz\BattlEye\Battleye-Filters-1.9.zip` in place  
+            - move the extracted files to the `c:\cfgdayz\BattlEye\` level
+            - Should look something like:
+            > `c:\cfgdayz\BattlEye\addbackpackcargo.txt`  
+            > `c:\cfgdayz\BattlEye\addmagazinecargo.txt`  
+            > ...
+        - we'll come back to all of these  
     - `streamcmd.zip` -> `c:\steamcmd`
     - `@DayZMod_Server-1.9.0-Full.rar` -> `c:\arma2oa`
         - Extracted files should look something like:
@@ -55,7 +61,6 @@
         - Extracted files should look something like:
         > c:\arma2oa\MPMissions\dayz_1337.chernarus\config_dist.sqf  
         > ...
-
 # 3 Configuration
 
 - Install games TODO:

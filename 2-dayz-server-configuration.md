@@ -109,6 +109,12 @@
 
 # 4 Configuration
 
-1. asfasdf
+1. Make a copy of `c:\arma2oa\MPMissions\dayz_1337.chernarus\config_dist.sqf`, then rename to `config.sqf`
+    - Edit `config.sqf` and set `dayZ_instance = 1337;`
+    - you can set `dayZ_serverName` to show watermark in bottom left during gameplay (max 6 characters)
+    - You can edit `dayz_ServerMessages` to display custom login messages
 
+2. Delete folder `c:\arma2oa\cfgdayz`
+    - The `aram2oaserver` can read these files which makes it susceptible to hackers/scripters 
 
+3. 

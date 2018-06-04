@@ -22,13 +22,22 @@
     - dayz_1337.chernarus.rar  
 
 **Windows Server Support Files**   
-> make sure to get both x86 and x64 versions installed.
+> make sure to get both x86 and x64 versions installed  
+> **Next time try without x64 version**
 - [Visual C++ Redistributable for Visual Studio 2012 Update 4](https://www.microsoft.com/en-us/download/details.aspx?id=30679)  
 - [Visual C++ Redistributable Packages for Visual Studio 2013](https://www.microsoft.com/en-us/download/details.aspx?id=40784)  
 - [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145)  
+- [Microsoft Visual C++ 2010 SP1 Redistributable Package (x86)](https://www.microsoft.com/en-us/download/details.aspx?id=8328)
 
-**MySQL** (Not the full Server, just need to be able to execute commands)  
-- [MySQL Shell 8.0.11](https://dev.mysql.com/downloads/shell/)  
+**MySQL Shell**
+- Since we are not running a MySQL Database on our DayZ server, we just need something to connect and execute database queries, so we'll use MySQL Shell
+- Two options to get it:
+    1. Download the shell itself and extract it to `c:\Program Files\MySQL\<copy_here>`
+        - [MySQL Shell 8.0.11](https://dev.mysql.com/downloads/shell/)  
+    - _OR_
+    2. Download MSI installer, which downloads and places it for you.
+        - Once in the installer, select custom, select shell
+        - image here
 
 **SteamCMD**  
 - [SteamCMD for Windows](https://steamcdn-a.akamaihd.net/client/installer/steamcmd.zip)  

@@ -5,7 +5,10 @@
 - for any questions/suggestions/corrections/comments please use the Issues tab
 
 ## Why AWS
-- wanted to make this for users who may have experience with AWS or would like to learn.  Lots of cool stuff there.
+- Wanted to make this for users who may have experience with AWS or would like to learn.  Lots of cool stuff there.
+- More resilient to failures: if your database and Arma2 servers are running on the same machine and crash, you potentially loose everything.  With a remote database, your Arma2 server can crash and you just spin up a new one.
+- Database backups are included automatically with AWS and retained for 7 days by default.
+    - it's also very easy to create Snapshots of important points in the server's history
 
 ## Prerequisites
 

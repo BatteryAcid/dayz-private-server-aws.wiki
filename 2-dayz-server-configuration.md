@@ -137,12 +137,17 @@
     - `requiredBuild = 131129;` (or higher if a new build of arma2oa is released)
     - `template = dayz_1337.Chernarus;`
 
-4. Edit `c:\cfgdayz\BattlEye\BEServer.cfg`
+4. Edit `c:\cfgdayz\HiveExt.ini`
+    - At this point we haven't setup the database but once you have the host, name, username, password, then you can fill these out.  **Just don't forget.**
+    - Verify `type = MySql` and uncommented
+    - you can also change the time of day to a fixed (or Static) time.
+
+5. Edit `c:\cfgdayz\BattlEye\BEServer.cfg`
     - Set `RconPassword`, do not leave empty
     - Used with DaRT and other admin Tools.
     - Note: While the server is running this file is locked and renamed for the instance
 
-5. Edit `c:\servertools\WatchDog.bat`
+6. Edit `c:\servertools\WatchDog.bat`
     - `MYSQLPath` has to be updated to point to MySQL Shell installation
         - Actually not sure this is even used
     - `MYSQLExe` has to be changed to point to MySQL Shell executable 
@@ -150,24 +155,24 @@
     - _We'll come back to the database settings after we set it up_
     - otherwise just look over all the `set` lines to make sure they look correct
 
-6. Edit `c:\servertools\BEC\config\config.cfg`
+7. Edit `c:\servertools\BEC\config\config.cfg`
     - Verify the following:
         - `Ip = 127.0.0.1`
         - `Port = 2302`
         - `BePath = C:\cfgdayz\BattlEye`
    - Comment out `BeCustomBanFiles`, `WhiteListFile`, and `WhiteListKickMsg` unless of course you're using them
 
-7. Edit `c:\windows\system32\drivers\etc\hosts`
+8. Edit `c:\windows\system32\drivers\etc\hosts`
     - BEC is no longered maintained but will still try to _Phone home_, so to short circuit this quicker, add the following  
         > 127.0.0.1 ibattle.org   
         > 127.0.0.1 www.ibattle.org
 
-8. Back in PowerShell, add the firewall settings.  Run the following:
+9. Back in PowerShell, add the firewall settings.  Run the following:
 > - netsh advfirewall firewall add rule name="ArmA 2 OA UDP 2302" protocol=UDP dir=in localport=2302 action=allow  
 > - netsh advfirewall firewall add rule name="ArmA 2 OA UDP 2303” protocol=UDP dir=in localport=2303 action=allow  
 > - netsh advfirewall firewall add rule name="ArmA 2 OA UDP outbound” protocol=UDP dir=out localport=any action=allow  
 > - netsh advfirewall firewall add rule name="ArmA 2 OA TCP 3306” protocol=TCP dir=in localport=3306 action=allow  
   
-9. Edit `c:\steam_appid.txt`, set it to `224580`
+10. Edit `c:\steam_appid.txt`, set it to `224580`
     - this is the DayZ mod game id and is required.
 

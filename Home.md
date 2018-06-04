@@ -1,8 +1,8 @@
 ## Welcome to the dayz-private-server wiki!
 - Contents include instructions on how to host a **Vanilla DayZ Private Server on AWS**
 - When finished you and your friends should be able to connect and play! (with limitations, see below)
-- TODO: credits to other blog, largely based on that guide
-- for any questions/suggestions/corrections/comments please use the Issues tab
+- Big thanks to [The Dead Return: How-To Create Your Own DayZ Mod Vanilla Server](https://helpthedeadreturn.wordpress.com/2015/12/01/how-to-create-your-own-dayzmod-vanilla-server/), this is largely based on that guide
+- For any questions/suggestions/corrections/comments please use the Issues tab
 
 ## Why AWS
 - Wanted to make this for users who may have experience with AWS or would like to learn.  Lots of cool stuff there.

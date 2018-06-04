@@ -37,7 +37,7 @@
     - _OR_
     2. Download MSI installer, which downloads and places it for you.
         - Once in the installer, select custom, select shell
-        - image here
+        > <img src="https://raw.githubusercontent.com/BatteryAcid/dayz-private-server-aws/master/docs/images/mysql-msi-installer.png" width="600">  
 
 **SteamCMD**  
 - [SteamCMD for Windows](https://steamcdn-a.akamaihd.net/client/installer/steamcmd.zip)  

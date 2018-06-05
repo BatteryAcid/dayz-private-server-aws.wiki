@@ -1,1 +1,3 @@
 - `hitpoints column` from `object_data`: the lower the value the higher the actual health is.  So 0 is full health, 1 is completely broken.
+- Starting: just launch `WatchDog.bat` and `Dart`, watchdog takes care of the rest.  
+- Stopping: just hit the `x` on the `Hive` popup.  Watchdog will restart everything.

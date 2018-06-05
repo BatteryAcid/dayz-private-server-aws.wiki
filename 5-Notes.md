@@ -1,0 +1,1 @@
+- `hitpoints column` from `object_data`: the lower the value the higher the actual health is.  So 0 is full health, 1 is completely broken.

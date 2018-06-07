@@ -28,3 +28,5 @@
 [Consolidated config files and server tools](https://github.com/BatteryAcid/dayz-private-server-aws/raw/master/dist/dayz-mod-1.9.0)
     - Also, had to run these instructions to get the privileges correct to be allowed to run the scripts
         - https://stackoverflow.com/a/30874794/1956540
+
+> Head over to [running-dayz-server](https://github.com/BatteryAcid/dayz-private-server-aws/wiki/4-running-dayz-server) to get your DayZ server running

@@ -1,3 +1,4 @@
+## Database Creation and Configuration 
 
 1. Under RDS create a `db.t2.micro` MySQL database
     - use the free tier settings

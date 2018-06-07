@@ -1,3 +1,9 @@
+## Prerequisites
+
+1. Create a database security group with the following `inbound` rules
+> Custom TCP Rule TCP 3306 0.0.0.0/0 dayz host server  
+> Custom TCP Rule TCP 3306 yourIp/32 your IP
+
 ## Database Creation and Configuration 
 
 1. Under RDS create a `db.t2.micro` MySQL database

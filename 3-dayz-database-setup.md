@@ -1,8 +1,10 @@
 ## Prerequisites
 
 1. Create a database security group with the following `inbound` rules
-> Custom TCP Rule TCP 3306 0.0.0.0/0 dayz host server  
-> Custom TCP Rule TCP 3306 yourIp/32 your IP
+> `Custom TCP Rule TCP 3306 dayz-server-group` This is the group for the dayz server   
+> `Custom TCP Rule TCP 3306 yourIp/32` your IP so you can run the scripts
+
+2. Install a program on your computer to run SQL like MySQL Workbench
 
 ## Database Creation and Configuration 
 

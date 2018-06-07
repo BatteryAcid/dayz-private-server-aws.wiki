@@ -12,8 +12,9 @@
 
 ## Prerequisites
 
-- Must have a Steam account with both games `Arma2` and `Arma2 Operation Arrowhead` 
+- Must own both games `Arma2` and `Arma2 Operation Arrowhead` 
 - Of Course you'll also need the `DayZ Mod` game as well to play and test server connection
+- All are available through Steam.
 
 ## Limitations
 - Just getting started with hosting DayZ servers and Windows Servers in general, so there may be a few things I overlooked or may not be aware of

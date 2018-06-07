@@ -11,6 +11,7 @@
 1. Under RDS create a `db.t2.micro` MySQL database
     - use the free tier settings
     - take note of `database identifier, database name, username, password`
+    - attach the security group created above
 2. Edit `c:\cfgdayz\HiveExt.ini` & `c:\servertools\WatchDog.bat` to include database connection info
     > Host = This will be under the instance details labeled `Endpoint` like `dayz-db.adfsdf8sdff.us-east-1.rds.amazonaws.com`   
     > Type = MySql  

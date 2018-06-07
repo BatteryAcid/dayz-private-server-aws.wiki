@@ -137,23 +137,24 @@
     - `requiredBuild = 131129;` (or higher if a new build of arma2oa is released)
     - `template = dayz_1337.Chernarus;`
 
-4. Edit `c:\cfgdayz\HiveExt.ini`
-    - At this point we haven't setup the database but once you have the host, name, username, password, then you can fill these out.  **Just don't forget.**  Checkout the [dayz-database-setup](https://github.com/BatteryAcid/dayz-private-server-aws/wiki/3-dayz-database-setup) when done with these.
-    - Verify `type = MySql` and uncommented
-    - you can also change the time of day to a fixed (or Static) time.
-
-5. Edit `c:\cfgdayz\BattlEye\BEServer.cfg`
+4. Edit `c:\cfgdayz\BattlEye\BEServer.cfg`
     - Set `RconPassword`, do not leave empty
     - Used with DaRT and other admin Tools.
     - Note: While the server is running this file is locked and renamed for the instance
 
+5. Edit `c:\cfgdayz\HiveExt.ini`
+    - At this point we haven't setup the database but once you have the host/endpoint, name, username, password, then you can fill these out.  **Just don't forget.**
+    - Verify `type = MySql` and uncommented
+    - you can also change the time of day to a fixed (or Static) time.  
+    - _Checkout the [dayz-database-setup](https://github.com/BatteryAcid/dayz-private-server-aws/wiki/3-dayz-database-setup) to finish the configuration when done here._
+
 6. Edit `c:\servertools\WatchDog.bat`
-    - `MYSQLPath` has to be updated to point to MySQL Shell installation
-        - Actually not sure this is even used
     - `MYSQLExe` has to be changed to point to MySQL Shell executable 
-        - Like `set MYSQLExe="C:\Program Files\MySQL\MySQL Server 8.0\bin\mysql.exe"` 
-    - _We'll come back to the database settings after we set it up_
+        - Like `set MYSQLExe="C:\Program Files\MySQL\MySQL Shell 8.0\bin\mysqlsh.exe"` 
     - otherwise just look over all the `set` lines to make sure they look correct
+    - Also, under function `:StartMysql` make sure `--sql` is added right before `--execute` parameter  
+        - because we're using the shell we have to tell it to use SQL by default (go figure)
+    - _Checkout the [dayz-database-setup](https://github.com/BatteryAcid/dayz-private-server-aws/wiki/3-dayz-database-setup) to finish the configuration when done here._
 
 7. Edit `c:\servertools\BEC\config\config.cfg`
     - Verify the following:

@@ -26,3 +26,5 @@
     - There are some Windows/Linux case-sensitive compatibility issues and these were the only two places it occured
     - **OR** you can use the files in the parent repository where I've already made the changes:
 [Consolidated config files and server tools](https://github.com/BatteryAcid/dayz-private-server-aws/raw/master/dist/dayz-mod-1.9.0)
+    - Also, had to run these instructions to get the privileges correct to be allowed to run the scripts
+        - https://stackoverflow.com/a/30874794/1956540

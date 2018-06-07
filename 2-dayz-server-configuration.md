@@ -138,7 +138,7 @@
     - `template = dayz_1337.Chernarus;`
 
 4. Edit `c:\cfgdayz\HiveExt.ini`
-    - At this point we haven't setup the database but once you have the host, name, username, password, then you can fill these out.  **Just don't forget.**
+    - At this point we haven't setup the database but once you have the host, name, username, password, then you can fill these out.  **Just don't forget.**  Checkout the [dayz-database-setup](https://github.com/BatteryAcid/dayz-private-server-aws/wiki/3-dayz-database-setup) when done with these.
     - Verify `type = MySql` and uncommented
     - you can also change the time of day to a fixed (or Static) time.
 

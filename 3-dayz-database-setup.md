@@ -14,3 +14,5 @@
 3. Run all SQL files in 1.8.9 then in 1.9.0 from here https://github.com/DayZMod/DayZ/tree/Development/SQL  
     **- Before running `pCleanup.sql` and `pCleanupOOB.sql` you must do a find/replace on `Object_DATA` and replace with `object_data`**
     - There are some Windows/Linux case-sensitive compatibility issues and these were the only two places it occured
+    - **OR** you can use the files in the parent repository where I've already made the changes:
+[Consolidated config files and server tools](https://github.com/BatteryAcid/dayz-private-server-aws/raw/master/dist/dayz-mod-1.9.0)
